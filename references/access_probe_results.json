@@ -1,0 +1,56 @@
+[
+  {
+    "source": "weather",
+    "http": 200,
+    "bytes_saved": 8626,
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=32.45&longitude=-100.0&start_date=2023-01-01&end_date=2023-01-07&hourly=temperature_2m%2Cwind_speed_10m%2Cwind_speed_100m%2Cshortwave_radiation%2Cdirect_normal_irradiance%2Cdiffuse_radiation&models=era5&timezone=UTC&wind_speed_unit=ms",
+    "hours": 168,
+    "units": {
+      "time": "iso8601",
+      "temperature_2m": "\u00b0C",
+      "wind_speed_10m": "m/s",
+      "wind_speed_100m": "m/s",
+      "shortwave_radiation": "W/m\u00b2",
+      "direct_normal_irradiance": "W/m\u00b2",
+      "diffuse_radiation": "W/m\u00b2"
+    },
+    "nulls": {
+      "time": 0,
+      "temperature_2m": 0,
+      "wind_speed_10m": 0,
+      "wind_speed_100m": 0,
+      "shortwave_radiation": 0,
+      "direct_normal_irradiance": 0,
+      "diffuse_radiation": 0
+    }
+  },
+  {
+    "source": "demand",
+    "http": 200,
+    "bytes_saved": 32351,
+    "url": "https://api.eia.gov/v2/electricity/rto/region-data/data/?api_key=DEMO_KEY&frequency=hourly&data%5B0%5D=value&facets%5Brespondent%5D%5B%5D=ERCO&facets%5Btype%5D%5B%5D=D&start=2023-01-01T00&end=2023-01-07T23&sort%5B0%5D%5Bcolumn%5D=period&sort%5B0%5D%5Bdirection%5D=asc&length=200",
+    "total": "168",
+    "rows": 168,
+    "sample": [
+      {
+        "period": "2023-01-01T00",
+        "respondent": "ERCO",
+        "respondent-name": "Electric Reliability Council of Texas, Inc.",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "40795",
+        "value-units": "megawatthours"
+      }
+    ],
+    "error": null
+  },
+  {
+    "source": "costs",
+    "http": 200,
+    "bytes_saved": 25000000,
+    "url": "https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/csv/2024/v3.0.0/ATBe.csv",
+    "header": ",atb_year,core_metric_key,core_metric_parameter,core_metric_case,tax_credit_case,crpyears,technology,technology_alias,techdetail,techdetail2,resourcedetail,display_name,default,scale,maturity,scenario,core_metric_variable,units,value",
+    "status": "partial 2024 access probe only; discarded after confirming latest source",
+    "complete_download": false
+  }
+]

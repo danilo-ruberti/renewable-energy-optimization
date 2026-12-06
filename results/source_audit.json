@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "file": "eia_ERCO_demand_2022.json",
+      "hours": 8760,
+      "sha256_matches": true
+    },
+    {
+      "file": "eia_ERCO_demand_2023.json",
+      "hours": 8760,
+      "sha256_matches": true
+    },
+    {
+      "file": "eia_ERCO_demand_2024.json",
+      "hours": 8784,
+      "sha256_matches": true
+    },
+    {
+      "file": "weather_solar_central_texas_2022.json",
+      "hours": 8760,
+      "sha256_matches": true
+    },
+    {
+      "file": "weather_solar_central_texas_2023.json",
+      "hours": 8760,
+      "sha256_matches": true
+    },
+    {
+      "file": "weather_solar_central_texas_2024.json",
+      "hours": 8784,
+      "sha256_matches": true
+    },
+    {
+      "file": "weather_wind_west_texas_2022.json",
+      "hours": 8760,
+      "sha256_matches": true
+    },
+    {
+      "file": "weather_wind_west_texas_2023.json",
+      "hours": 8760,
+      "sha256_matches": true
+    },
+    {
+      "file": "weather_wind_west_texas_2024.json",
+      "hours": 8784,
+      "sha256_matches": true
+    }
+  ],
+  "note": "Raw file integrity and hourly completeness only. Interval alignment and physical weather conversion remain pending."
+}

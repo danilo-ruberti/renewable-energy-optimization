@@ -1,0 +1,14 @@
+[
+  {
+    "file": "weather_wind_west_texas_2025_boundary.json",
+    "sha256": "48a2922a387dc56804e6c52b2fb5e21c6cede0e27baba73a186324dcccb796d0"
+  },
+  {
+    "file": "weather_solar_central_texas_2025_boundary.json",
+    "sha256": "3c4c7521f357bc81689607e439d8979c77e25cb9263f64e2810577449c6c8870"
+  },
+  {
+    "file": "eia_ERCO_demand_2025_boundary.json",
+    "sha256": "fd311850afa2c26eee1175c4de41bb886ee34c1d9c6aee62ad62f72fb23db6f1"
+  }
+]

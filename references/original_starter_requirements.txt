@@ -1,0 +1,7 @@
+# Versions used for the executed Python 3.11 starter
+numpy==2.4.2
+pandas==3.0.1
+matplotlib==3.10.8
+cvxpy==1.7.5
+highspy==1.15.1
+jupyterlab==4.5.6

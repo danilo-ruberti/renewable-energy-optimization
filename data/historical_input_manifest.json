@@ -1,0 +1,156 @@
+{
+  "retrieved_utc": "2026-12-06T20:06:08Z",
+  "sites": {
+    "wind_west_texas": [
+      32.45,
+      -100.0
+    ],
+    "solar_central_texas": [
+      30.2672,
+      -97.7431
+    ]
+  },
+  "files": [
+    {
+      "file": "weather_solar_central_texas_2022.json",
+      "source": "Open-Meteo ERA5",
+      "year": 2022,
+      "site": "solar_central_texas",
+      "hours": 8760,
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "wind_speed_10m": "m/s",
+        "wind_speed_100m": "m/s",
+        "shortwave_radiation": "W/m\u00b2",
+        "direct_normal_irradiance": "W/m\u00b2",
+        "diffuse_radiation": "W/m\u00b2"
+      },
+      "sha256": "b7e60c60b4f0a0ab0151fdb4e74cfdcaba911e016b2ec882b72a46ec1ffd5561"
+    },
+    {
+      "file": "weather_wind_west_texas_2022.json",
+      "source": "Open-Meteo ERA5",
+      "year": 2022,
+      "site": "wind_west_texas",
+      "hours": 8760,
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "wind_speed_10m": "m/s",
+        "wind_speed_100m": "m/s",
+        "shortwave_radiation": "W/m\u00b2",
+        "direct_normal_irradiance": "W/m\u00b2",
+        "diffuse_radiation": "W/m\u00b2"
+      },
+      "sha256": "40089f810af7912c96f7e0fb492728d2c5428580a59ddc2c803cd107749a3f8a"
+    },
+    {
+      "file": "weather_wind_west_texas_2023.json",
+      "source": "Open-Meteo ERA5",
+      "year": 2023,
+      "site": "wind_west_texas",
+      "hours": 8760,
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "wind_speed_10m": "m/s",
+        "wind_speed_100m": "m/s",
+        "shortwave_radiation": "W/m\u00b2",
+        "direct_normal_irradiance": "W/m\u00b2",
+        "diffuse_radiation": "W/m\u00b2"
+      },
+      "sha256": "591f939e45ecfb929426a0a9c940d5e050b74a15eadc46ac0de2c03291c4646d"
+    },
+    {
+      "file": "weather_wind_west_texas_2024.json",
+      "source": "Open-Meteo ERA5",
+      "year": 2024,
+      "site": "wind_west_texas",
+      "hours": 8784,
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "wind_speed_10m": "m/s",
+        "wind_speed_100m": "m/s",
+        "shortwave_radiation": "W/m\u00b2",
+        "direct_normal_irradiance": "W/m\u00b2",
+        "diffuse_radiation": "W/m\u00b2"
+      },
+      "sha256": "1cd170dcfb26c1b41b662b8f50990e1b461f8df4a95ba89f6b044a7e4e22f442"
+    },
+    {
+      "file": "weather_solar_central_texas_2023.json",
+      "source": "Open-Meteo ERA5",
+      "year": 2023,
+      "site": "solar_central_texas",
+      "hours": 8760,
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "wind_speed_10m": "m/s",
+        "wind_speed_100m": "m/s",
+        "shortwave_radiation": "W/m\u00b2",
+        "direct_normal_irradiance": "W/m\u00b2",
+        "diffuse_radiation": "W/m\u00b2"
+      },
+      "sha256": "f734e274dd8211d1e30089cdc3bd55ff78b9298127f082a18ae31f1be95f2083"
+    },
+    {
+      "file": "weather_solar_central_texas_2024.json",
+      "source": "Open-Meteo ERA5",
+      "year": 2024,
+      "site": "solar_central_texas",
+      "hours": 8784,
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "wind_speed_10m": "m/s",
+        "wind_speed_100m": "m/s",
+        "shortwave_radiation": "W/m\u00b2",
+        "direct_normal_irradiance": "W/m\u00b2",
+        "diffuse_radiation": "W/m\u00b2"
+      },
+      "sha256": "3b2e0f6ac0a409eadb2fe5f8c1b94ced9cc586b2f04d03f0d71e2db4e3dc5e53"
+    },
+    {
+      "file": "eia_ERCO_demand_2022.json",
+      "source": "EIA-930",
+      "year": 2022,
+      "hours": 8760,
+      "source_units": [
+        "megawatthours"
+      ],
+      "minimum": 31949.0,
+      "maximum": 79830.0,
+      "sha256": "bddd78f8495e6e0a912fd6699a6016a00a5c6e33a514877aaab91d0cd56a39de"
+    },
+    {
+      "file": "eia_ERCO_demand_2023.json",
+      "source": "EIA-930",
+      "year": 2023,
+      "hours": 8760,
+      "source_units": [
+        "megawatthours"
+      ],
+      "minimum": 33681.0,
+      "maximum": 85432.0,
+      "sha256": "8a55dbf5955417ae51a4112d14fcaa7392131c00ed4aadb2f3ea34b4cf7bb136"
+    },
+    {
+      "file": "eia_ERCO_demand_2024.json",
+      "source": "EIA-930",
+      "year": 2024,
+      "hours": 8784,
+      "source_units": [
+        "megawatthours"
+      ],
+      "minimum": 36190.0,
+      "maximum": 85544.0,
+      "sha256": "e22d936d84e76f83e416d8b8a7f7b62a866247ec01ea4a27257078f8ec240581"
+    }
+  ],
+  "failures": [],
+  "status": "complete",
+  "note": "Raw source snapshots. Timestamps still need interval alignment; weather must be converted to capacity factors. No optimization results are implied."
+}

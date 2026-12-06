@@ -1,0 +1,17 @@
+.venv/
+.idea/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.DS_Store
+
+# Documentation stays local and is omitted from GitHub.
+*.md
+# Regenerable diagnostics and local editor/runtime state.
+results/*.log
+results/full_training_*
+results/ipm_target_check.log
+# Full ATB source exceeds GitHub's normal file-size limit.
+data/raw/ATB_2025_v2.csv
+# Local session identifiers and personal machine state.
+presentation/saved_deck_evidence.json

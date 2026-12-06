@@ -1,0 +1,185 @@
+{
+  "completed_utc": "2026-12-06T20:45:42.043804+00:00",
+  "packages": {
+    "numpy": "2.4.2",
+    "pandas": "3.0.1",
+    "cvxpy": "1.7.5",
+    "highspy": "1.15.1",
+    "pvlib": "0.14.0",
+    "scikit-learn": "1.9.1"
+  },
+  "inputs_and_code": [
+    {
+      "path": "energy/__init__.py",
+      "sha256": "1824da15c7a2f7ed9c25dc9cc634e228f11bec1ae9f6164aa18209512f2ee693"
+    },
+    {
+      "path": "energy/audit.py",
+      "sha256": "26e41cb6af553b5e268b36815c74c3fff39ec1192f5e7a153ba64727abbb91f2"
+    },
+    {
+      "path": "energy/costs.py",
+      "sha256": "4e48b0a8363790ccae59a46659db130825d443046045ffc937c3bd3137ef8214"
+    },
+    {
+      "path": "energy/demo.py",
+      "sha256": "5fed315b20cfc2bfef27ec16b7b3366e8cbe800df8f70a3884b4b5f1e1ceccb2"
+    },
+    {
+      "path": "energy/historical.py",
+      "sha256": "9f8cd2b72b25ed65d4eb377e38cea86432ed4ffd8737207a2ca3bd1142701049"
+    },
+    {
+      "path": "energy/model.py",
+      "sha256": "dfe21ae844ae441acf6ceb9c4003591f91dcbcfb61d76da4489ca7fccacd23c2"
+    },
+    {
+      "path": "energy/report.py",
+      "sha256": "a5d40f274ccb5adde476f5ea47b020cdea66a0ecabf198794075ecd00099cdfe"
+    },
+    {
+      "path": "energy/study.py",
+      "sha256": "27437745012fe259ea1cfdaf74ef80c424034db58c811ffa683503cd4d219634"
+    },
+    {
+      "path": "config/ercot_assumptions.json",
+      "sha256": "9521266c9eb0a2aff178e81cd97b0964e54860084785fcfb7db6c5cba9b95ba3"
+    },
+    {
+      "path": "config/research_design.json",
+      "sha256": "a3ece675ef71766a5dbdd4e2885d462489f00adeaac9bea37a19f4fbaf07d4e7"
+    },
+    {
+      "path": "data/boundary_manifest.json",
+      "sha256": "f9396437a0c80d3632b57077e38658fb453c7a39a915b7cdb60ad4671d7c4301"
+    },
+    {
+      "path": "data/historical_input_manifest.json",
+      "sha256": "c0aad3f0d7b77c0405a5c9ba6f32fcb509b3d7bcb710f8b3e4b3dbcabb54119a"
+    },
+    {
+      "path": "references/Final_Project_Guidance.pdf",
+      "sha256": "fa08702df4888c4df218e4204fe1c07ac96baffa24735a9d9030820e0428ee9b"
+    },
+    {
+      "path": "references/IEA_Reference_3.4MW_130.csv",
+      "sha256": "b817b0b0c549fbe1b76ac2054231f980f207adca3c09c6bb557b13aa1fbf0231"
+    },
+    {
+      "path": "references/IEA_Reference_3.4MW_130.yaml",
+      "sha256": "86dc4a33b446c4dd72530c88c0bc130eb39e28c45dcd7f73cd545f131e9c7034"
+    },
+    {
+      "path": "references/Submitted_Proposal.docx",
+      "sha256": "51c075989ffa2ebd4386579b60da4948c5e9031c82709ef2f65110248ba2b10c"
+    },
+    {
+      "path": "references/access_probe_results.json",
+      "sha256": "8134b03de17a15657f2577ca7868d0e919bf3577120ba156927aa57a256ffb5c"
+    },
+    {
+      "path": "references/atb_2025_access.json",
+      "sha256": "1cac7f9b2f968060192851adcbcbc61b560f75ebc33dfed837a44dc2a0ecd012"
+    },
+    {
+      "path": "references/atb_2026_candidates.csv",
+      "sha256": "edaacd7909201905020884694b9f284023027de5b8323520e8f2e20ebfec3954"
+    },
+    {
+      "path": "references/demand_access_sample.json",
+      "sha256": "80bc6e8975a930af79fdc94a1f4c1a0830a58c7a7c04affb2a69a0f898f87dbd"
+    },
+    {
+      "path": "references/original_starter_requirements.txt",
+      "sha256": "432465bbd58e368ce52f6b1377295c16f22880943bda597a24f3af57fd602f18"
+    },
+    {
+      "path": "references/pycharm_original_main.py.txt",
+      "sha256": "bec6b07c8dc4f5cca9a44b4d1ea001eb4bdc141a8f258929a81519b600905ea0"
+    },
+    {
+      "path": "references/weather_access_sample.json",
+      "sha256": "5a21a224151b4eef9d57721101fa6e74885109e2e72ed65924f656040758ba88"
+    },
+    {
+      "path": "references/wind_curve_provenance.json",
+      "sha256": "51e9096737b42885f76831e284813acbb60d067af6fece86f8d634eeccca8142"
+    },
+    {
+      "path": "data/processed/atb_selected_rows.csv",
+      "sha256": "c9392f38fbbf65120686dac0bdec92ee6c6c834d70063eeca58459170bf2114c"
+    },
+    {
+      "path": "data/processed/ercot_hourly.csv",
+      "sha256": "2cb295abf472ab7b2bdc34dbd6cbb3cad048e0ca0fda003bb568209f0ffb81b5"
+    },
+    {
+      "path": "data/processed/hourly_summary.csv",
+      "sha256": "462fd501a37692ee635aa4ef4028241696e4bde4d65e24a5881e47c52d405ec3"
+    },
+    {
+      "path": "data/processed/representative_scenarios.csv",
+      "sha256": "81ba294cc40e63fcb50caf997e5c7846d97c10eb0216f1a1be7444e557701aba"
+    },
+    {
+      "path": "data/processed/scenario_assignments.csv",
+      "sha256": "7eb18e77ec4b4a3d2ce2c3982b8cdb0f559a4f4deab04094c8f7b5a3cda32bbd"
+    },
+    {
+      "path": "data/processed/training_scenarios.csv",
+      "sha256": "9b9de4901c6df9af22d48419c493f64331e1484f0bb769145f0d4db2d3604b05"
+    },
+    {
+      "path": "data/raw/ATB_2025_v2.csv",
+      "sha256": "3f47995c827970f18e574aef852f8b8b8ee5e2aabb5a172dc0e9a75d70d45fb3"
+    },
+    {
+      "path": "data/raw/eia_ERCO_demand_2022.json",
+      "sha256": "bddd78f8495e6e0a912fd6699a6016a00a5c6e33a514877aaab91d0cd56a39de"
+    },
+    {
+      "path": "data/raw/eia_ERCO_demand_2023.json",
+      "sha256": "8a55dbf5955417ae51a4112d14fcaa7392131c00ed4aadb2f3ea34b4cf7bb136"
+    },
+    {
+      "path": "data/raw/eia_ERCO_demand_2024.json",
+      "sha256": "e22d936d84e76f83e416d8b8a7f7b62a866247ec01ea4a27257078f8ec240581"
+    },
+    {
+      "path": "data/raw/eia_ERCO_demand_2025_boundary.json",
+      "sha256": "fd311850afa2c26eee1175c4de41bb886ee34c1d9c6aee62ad62f72fb23db6f1"
+    },
+    {
+      "path": "data/raw/weather_solar_central_texas_2022.json",
+      "sha256": "b7e60c60b4f0a0ab0151fdb4e74cfdcaba911e016b2ec882b72a46ec1ffd5561"
+    },
+    {
+      "path": "data/raw/weather_solar_central_texas_2023.json",
+      "sha256": "f734e274dd8211d1e30089cdc3bd55ff78b9298127f082a18ae31f1be95f2083"
+    },
+    {
+      "path": "data/raw/weather_solar_central_texas_2024.json",
+      "sha256": "3b2e0f6ac0a409eadb2fe5f8c1b94ced9cc586b2f04d03f0d71e2db4e3dc5e53"
+    },
+    {
+      "path": "data/raw/weather_solar_central_texas_2025_boundary.json",
+      "sha256": "3c4c7521f357bc81689607e439d8979c77e25cb9263f64e2810577449c6c8870"
+    },
+    {
+      "path": "data/raw/weather_wind_west_texas_2022.json",
+      "sha256": "40089f810af7912c96f7e0fb492728d2c5428580a59ddc2c803cd107749a3f8a"
+    },
+    {
+      "path": "data/raw/weather_wind_west_texas_2023.json",
+      "sha256": "591f939e45ecfb929426a0a9c940d5e050b74a15eadc46ac0de2c03291c4646d"
+    },
+    {
+      "path": "data/raw/weather_wind_west_texas_2024.json",
+      "sha256": "1cd170dcfb26c1b41b662b8f50990e1b461f8df4a95ba89f6b044a7e4e22f442"
+    },
+    {
+      "path": "data/raw/weather_wind_west_texas_2025_boundary.json",
+      "sha256": "48a2922a387dc56804e6c52b2fb5e21c6cede0e27baba73a186324dcccb796d0"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "cost_currency": "2023 real USD",
+  "atb_edition": 2025,
+  "projection_year": 2026,
+  "filters": {
+    "scenario": "Moderate",
+    "core_metric_case": "R&D",
+    "crpyears": 30
+  },
+  "investment_basis": "OCC: overnight costs; our own CRF. ATB construction financing and tax-credit financial model are not used.",
+  "atb_url": "https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/csv/2025/v2.0.0/ATBe.csv",
+  "technology_cost_classes": [
+    [
+      "UtilityPV",
+      "Class5"
+    ],
+    [
+      "LandbasedWind",
+      "Class4"
+    ],
+    [
+      "NaturalGas_FE",
+      "NG Combustion Turbine (F-Frame)"
+    ]
+  ],
+  "battery_linear_decomposition": {
+    "OCC": {
+      "power_component_per_kw": 351.228768214638,
+      "energy_component_per_kwh": 211.25972848293773,
+      "maximum_residual": 1.3642420526593924e-12
+    },
+    "Fixed O&M": {
+      "power_component_per_kw": 14.049150728585515,
+      "energy_component_per_kwh": 8.450389139317513,
+      "maximum_residual": 9.947598300641403e-14
+    }
+  },
+  "gas_fuel": {
+    "price_usd_per_mcf": 2.65,
+    "year": 2023,
+    "source": "https://www.eia.gov/dnav/ng/hist/n3045tx3a.htm",
+    "assumed_mmbtu_per_mcf": 1.036,
+    "heat_rate_mmbtu_per_mwh": 9.717,
+    "variable_om_usd_per_mwh": 8.5
+  },
+  "research_assumptions": {
+    "real_discount_rate": 0.05,
+    "lifetimes_years": [
+      30,
+      30,
+      30,
+      15,
+      15
+    ],
+    "investment_budget_usd": 400000000,
+    "capacity_upper_mw_mwh": [
+      250,
+      250,
+      120,
+      120,
+      1200
+    ],
+    "voll_usd_per_mwh": 10000,
+    "throughput_usd_per_mwh_each_direction": 1,
+    "battery_duration_range_hours": [
+      2,
+      10
+    ],
+    "note": "Budget, capacity bounds, discount rate, lifetimes, fuel heat-content conversion, VOLL and throughput cost are study assumptions, not measured ERCOT parameters. Wind power curve is an IEA reference turbine, not the exact ATB cost turbine."
+  },
+  "settings": {
+    "capex_per_unit": [
+      1192917.8967518574,
+      1624316.01895734,
+      1098900.0,
+      351228.768214638,
+      211259.72848293773
+    ],
+    "annual_fixed_om_per_unit": [
+      23180.91587030739,
+      39606.145,
+      26500.0,
+      14049.150728585515,
+      8450.389139317513
+    ],
+    "capital_recovery_factor": [
+      0.06505143508027657,
+      0.06505143508027657,
+      0.06505143508027657,
+      0.09634228760924433,
+      0.09634228760924433
+    ],
+    "capacity_upper": [
+      250,
+      250,
+      120,
+      120,
+      1200
+    ],
+    "investment_budget": 400000000.0,
+    "gas_variable_cost": 33.35526061776062,
+    "value_of_lost_load": 10000.0,
+    "battery_throughput_cost": 1.0,
+    "eta_charge": 0.9219544457292888,
+    "eta_discharge": 0.9219544457292888,
+    "initial_soc_fraction": 0.5,
+    "dt_hours": 1.0,
+    "days_per_year": 365.0,
+    "highs_solver": "choose",
+    "minimum_renewable_share": 0.0,
+    "battery_duration_bounds_hours": [
+      2.0,
+      10.0
+    ]
+  },
+  "atb_snapshot_sha256": "3f47995c827970f18e574aef852f8b8b8ee5e2aabb5a172dc0e9a75d70d45fb3"
+}

@@ -1,0 +1,9 @@
+{
+  "training_peak_raw_mw": 85432.0,
+  "demand_scale": 0.0011705215844180167,
+  "timezone": "fixed UTC-06:00; no DST",
+  "intervals": "end timestamps in UTC; local date from interval start",
+  "solar": "single-axis tracking, +/-60 deg, GCR .35; isotropic POA at midpoint; Faiman temperature; PVWatts; DC/AC 1.3; DC losses 14%; inverter nominal efficiency 96%; gamma -.0035/K",
+  "wind": "IEA 3.4 MW/130 m tabular curve, 3370 kW rating; 110 m hub via .14 shear; 10% aggregate losses; zero below documented 4 m/s cut-in and at >=25 m/s cut-out. Simplified reference technology, not exact ATB T1 turbine.",
+  "status": "modeled capacity factors from reanalysis, not measured generation"
+}

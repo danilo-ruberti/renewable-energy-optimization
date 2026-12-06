@@ -1,0 +1,40 @@
+Renewable Energy Portfolio Under Uncertainty
+Noah Tan and Danilo Ruberti, Group 10, ADSP 32013 IP01
+
+Python 3.13 environment:
+  python3.13 -m venv .venv
+  .venv/bin/python -m pip install -r requirements-lock.txt
+  .venv/bin/python main.py
+
+Other commands:
+  .venv/bin/python main.py --audit-only
+  .venv/bin/python main.py --synthetic
+  .venv/bin/python scripts/check_ercot_model.py
+
+For notebook execution:
+  .venv/bin/python -m ipykernel install --prefix .venv --name optimization-project --display-name 'OptimizationProjet (.venv)'
+  .venv/bin/python main.py --execute-notebook
+
+The historical notebook is notebooks/ERCOT_Historical_Study.ipynb.
+Saved results and charts are in results/ercot and figures/ercot.
+Default runs use included snapshots and selected ATB cost rows.
+Markdown documents remain local and are excluded from version control.
+The report writer may regenerate ignored local Markdown after a run.
+
+The 306 MB original ATB CSV is omitted. Exact selected rows are included in
+data/processed/atb_selected_rows.csv. Full source download if required:
+  curl -L --fail https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/csv/2025/v2.0.0/ATBe.csv -o data/raw/ATB_2025_v2.csv
+Expected SHA-256:
+  3f47995c827970f18e574aef852f8b8b8ee5e2aabb5a172dc0e9a75d70d45fb3
+
+Study assumptions and source filters: config/ercot_assumptions.json
+Demand/weather manifests: data/historical_input_manifest.json and data/boundary_manifest.json
+Presentation reference and source: presentation/
+The live presentation requires PowerPoint export from its saved deck.
+
+Results describe a hypothetical portfolio scaled to a 100 MW training peak,
+using 2022-2023 for training and 2024 for holdout evaluation. Resource
+availability is modeled from reanalysis and reference technology assumptions.
+The code permits shortages at a declared penalty and uses daily cyclic storage.
+Review the notebook's limitations, source references and GenAI disclosure.
+Nothing is submitted by running these scripts.

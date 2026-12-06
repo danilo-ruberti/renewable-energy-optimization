@@ -1,0 +1,8 @@
+{
+  "url": "https://oedi-data-lake.s3.amazonaws.com/ATB/electricity/csv/2025/v2.0.0/ATBe.csv",
+  "http_head": 200,
+  "content_length": 320728715,
+  "last_modified": "Fri, 13 Nov 2026 16:14:18 GMT",
+  "etag": "235cd9edba0a59af05e4e02d9e947a8b-19",
+  "status": "reachable; full file not downloaded or curated"
+}

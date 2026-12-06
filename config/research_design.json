@@ -1,0 +1,35 @@
+{
+  "case": "Texas/ERCOT",
+  "status": "historical pipeline implemented; full 730-day training LP and 2024 policy evaluation",
+  "training_years": [
+    2022,
+    2023
+  ],
+  "holdout_years": [
+    2024
+  ],
+  "demand_training_peak_mw": 100,
+  "timezone": "UTC",
+  "wind_site_lat_lon": [
+    32.45,
+    -100.0
+  ],
+  "solar_site_lat_lon": [
+    30.2672,
+    -97.7431
+  ],
+  "pending": [
+    "Team review of assumptions and results",
+    "Create and rehearse final presentation; decide speaking split",
+    "Final submission package review"
+  ],
+  "completed": [
+    "Complete aligned fixed-CST years and boundary hours",
+    "pvlib solar and published reference wind power curve",
+    "ATB 2025/v2 sourced cost selection and power/energy battery cost split",
+    "Full 730-day training RP/EV/EEV and VSS",
+    "2024 holdout and gas-only policy benchmark",
+    "Battery-cost, renewable-target, VOLL and gas-price sensitivities",
+    "Hand-computed checks and feasibility/objective validation"
+  ]
+}

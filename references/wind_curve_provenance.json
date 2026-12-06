@@ -1,0 +1,15 @@
+{
+  "retrieved": "2026-12-06",
+  "files": [
+    {
+      "file": "references/IEA_Reference_3.4MW_130.csv",
+      "url": "https://raw.githubusercontent.com/NatLabRockies/turbine-models/main/turbine_models/data/Onshore/IEA_Reference_3.4MW_130.csv",
+      "sha256": "b817b0b0c549fbe1b76ac2054231f980f207adca3c09c6bb557b13aa1fbf0231"
+    },
+    {
+      "file": "references/IEA_Reference_3.4MW_130.yaml",
+      "url": "https://raw.githubusercontent.com/NatLabRockies/turbine-models/main/turbine_models/specs/Onshore/IEA_Reference_3.4MW_130.yaml",
+      "sha256": "86dc4a33b446c4dd72530c88c0bc130eb39e28c45dcd7f73cd545f131e9c7034"
+    }
+  ]
+}
